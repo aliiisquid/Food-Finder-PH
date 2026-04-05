@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.main {
+    position: relative;
+    background: #fff;
+    height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    padding: 0 20px;
+    background-color: rgb(38, 55, 111);
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    font-family: Tahoma;
+    font-size: 35px;
+    color: whitesmoke;
+}
+
+.logo {
+    font-family: Tahoma;
+    font-size: 35px;
+    color: whitesmoke;
+    padding-left: 50px;
+    background: url("logo.jpg") no-repeat left center; /*logo pic*/
+    background-size: 45px auto;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+}
+
+.menu ul li {
+    margin-left: 40px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: whitesmoke;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover {
+    color: rgb(129, 192, 251);
+}
+
+.greet{
+    width: 80%;
+    margin: 50px auto;
+    font-family: "Poppins", sans-serif;
+}
+
+.contact-box{
+    background: #fff;
+    display: flex;
+    border-radius: 30px;
+    margin-top: 20px;
+    box-shadow: 0px 5px 15px 0px rgb(129, 192, 251);
+}
+
+.contact-left{
+    flex-basis: 60%;
+    padding: 40px 60px;
+}
+
+.contact-right{
+    flex-basis: 40%;
+    padding: 40px;
+    background: rgb(38, 55, 111);
+    color: #fff;
+    border-radius: 30px;
+    box-shadow: 0px 5px 15px 0px rgb(129, 192, 251);
+}
+
+h1{
+    margin-bottom: 5px;
+}
+
+.greet p{
+    margin-bottom: 20px;
+}
+
+.input-row{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.input-row .input-group{
+    flex-basis: 45%;
+}
+
+input{
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+    padding-bottom: 5px;
+}
+
+textarea{
+    width: 100%;
+    border: 1px solid #ccc;
+    outline: none;
+    padding: 1opx;
+    box-sizing: border-box;
+}
+
+label{
+    margin-bottom: 6px;
+    display: block;
+    color: rgb(38, 55, 111);
+}
+
+button{
+    background: rgb(38, 55, 111);
+    width: 100px;
+    border: none;
+    outline: none;
+    color: #fff;
+    height: 35px;
+    border-radius: 30px;
+    margin-top: 20px;
+    box-shadow: 0px 5px 15px 0px rgb(129, 192, 251);
+}
+
+.contact-left h3{
+    color: rgb(38, 55, 111);
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+tr td:first-child{
+    padding-right: 20px;
+}
+
+tr td{
+    padding-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .contact-box {
+    flex-direction: column;
+  }
+
+  .contact-left, .contact-right {
+    flex-basis: 100%;
+    padding: 20px;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+
+  .input-row .input-group {
+    flex-basis: 100%;
+  }
+
+  .menu ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

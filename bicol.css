@@ -1,0 +1,328 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.main {
+    background: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    padding: 0 20px;
+    background-color: rgb(38, 55, 111);
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    font-family: Tahoma;
+    font-size: 35px;
+    color: whitesmoke;
+}
+
+.logo {
+    font-family: Tahoma;
+    font-size: 35px;
+    color: whitesmoke;
+    padding-left: 50px;
+    background: url("logo.jpg") no-repeat left center; /*logo pic*/
+    background-size: 45px auto;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+}
+
+.menu ul li {
+    margin-left: 40px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: whitesmoke;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover {
+    color: rgb(129, 192, 251);
+}
+
+.cities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    margin-left: 120px;
+    padding: 0;
+}
+
+.cities a {
+    display: inline-block;
+    background: rgb(38, 55, 111);
+    padding: 10px 25px;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.cities a:hover {
+    background: rgb(129, 192, 251);
+}
+
+.foods {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    margin: 40px;
+    margin-left: 120px;
+}
+
+
+.bicole {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 300px;
+    margin: 0;
+    background-color: rgb(38, 55, 111);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.bicole-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.bicole-text h4 {
+    margin: 10px 0 5px;
+    color: white;
+}
+
+.bicole-text p {
+    font-family: Tahoma, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: white;
+    text-align: justify;
+}
+
+.laing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 300px;
+    margin: 0;
+    background-color: rgb(38, 55, 111);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.laing-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.laing-text h4 {
+    margin: 10px 0 5px;
+    color: white;
+}
+
+.laing-text p {
+    font-family: Tahoma, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: white;
+    text-align: justify;
+}
+
+.pinangat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 300px;
+    margin: 0;
+    background-color: rgb(38, 55, 111);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.pinangat-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.pinangat-text h4 {
+    margin: 10px 0 5px;
+    color: white;
+}
+
+.pinangat-text p {
+    font-family: Tahoma, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: white;
+    text-align: justify;
+}
+
+.kinunot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 300px;
+    margin: 0;
+    background-color: rgb(38, 55, 111);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.kinunot-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.kinunot-text h4 {
+    margin: 10px 0 5px;
+    color: white;
+}
+
+.kinunot-text p {
+    font-family: Tahoma, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: white;
+    text-align: justify;
+}
+
+.sinantolan {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 300px;
+    margin: 0;
+    background-color: rgb(38, 55, 111);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+    margin-left: 320px;
+}
+
+.sinantolan-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.sinantolan-text h4 {
+    margin: 10px 0 5px;
+    color: white;
+}
+
+.sinantolan-text p {
+    font-family: Tahoma, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: white;
+    text-align: justify;
+}
+
+.pili {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 300px;
+    margin: 0;
+    background-color: rgb(38, 55, 111);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.pili-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.pili-text h4 {
+    margin: 10px 0 5px;
+    color: white;
+}
+
+.pili-text p {
+    font-family: Tahoma, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: white;
+    text-align: justify;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+
+  .menu ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cities {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .cities li {
+    flex: 0 0 auto;
+  }
+
+  .foods > div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+
+  .foods h4, .foods p {
+    text-align: center;
+  }
+}

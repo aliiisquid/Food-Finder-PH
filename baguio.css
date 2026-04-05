@@ -1,0 +1,36 @@
+
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+
+  .menu ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cities {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .cities li {
+    flex: 0 0 auto;
+  }
+
+  .foods > div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+
+  .foods h4, .foods p {
+    text-align: center;
+  }
+}
